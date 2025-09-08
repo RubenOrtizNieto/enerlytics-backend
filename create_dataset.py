@@ -7,7 +7,7 @@ from esios_client import get_esios_data
 # --- CONFIGURACIÓN ---
 DB_FILE = "esios_ml_database.db"
 TARGET_TABLE = "energy_market_data"
-YEARS_TO_FETCH = 1 # ¡Modifica esto para cambiar el rango de años!
+YEARS_TO_FETCH = 15 # ¡Modifica esto para cambiar el rango de años!
 
 # --- LISTA EXTENDIDA DE INDICADORES RELEVANTES PARA PREDICCIÓN DE PRECIOS ---
 # Selección de ~50 indicadores clave del mercado eléctrico español.
