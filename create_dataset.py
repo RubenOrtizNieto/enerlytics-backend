@@ -117,9 +117,10 @@ def create_dataset(years: int):
 
     df_pivot = df_pivot.rename(columns=INDICATORS_TO_FETCH)
     
-    print(" > Remuestreando a frecuencia horaria y rellenando huecos...")
-    df_resampled = df_pivot.resample('h').mean()
-    df_resampled = df_resampled.ffill().bfill()
+    df_resampled = df_pivot
+    #print(" > Remuestreando a frecuencia horaria y rellenando huecos...")
+    #df_resampled = df_pivot.resample('h').mean()
+    #df_resampled = df_resampled.ffill().bfill()
     
     print("\n3. Cargando datos en la base de datos...")
     
